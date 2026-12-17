@@ -27,8 +27,8 @@ export const contacts: Contact[] = [
   },
   {
     label: "Twitter / X",
-    handle: "@wuyuandev",
-    href: "https://x.com/wuyuandev",
+    handle: "@WuyuanNeko",
+    href: "https://x.com/WuyuanNeko",
     icon: "x",
   },
   {

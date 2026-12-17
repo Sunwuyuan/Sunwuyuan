@@ -8,7 +8,7 @@ export const site = {
   description:
     "今年欢笑复明年，秋月春风等闲度。孙悟元的个人主页、产品与博客。",
   tagline: "今年欢笑复明年，秋月春风等闲度。",
-  twitter: "@wuyuandev",
+  twitter: "@WuyuanNeko",
   email: "sun@wuyuan.dev",
   ogImage: "/covers/default.png",
   avatar: "/media/avatar.png",

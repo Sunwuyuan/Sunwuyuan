@@ -23,7 +23,7 @@ export function Hero() {
 
         <div className="mt-9 flex flex-wrap gap-3">
           <a
-            href="https://x.com/wuyuandev"
+            href="https://x.com/WuyuanNeko"
             target="_blank"
             rel="noopener noreferrer"
             className={cn(

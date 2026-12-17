@@ -81,7 +81,7 @@ export function SiteHeader({ articles }: { articles: Article[] }) {
               <Search />
             </Button>
             <a
-              href="https://x.com/wuyuandev"
+              href="https://x.com/WuyuanNeko"
               target="_blank"
               rel="noopener noreferrer"
               className={cn(
