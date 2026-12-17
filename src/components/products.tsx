@@ -6,15 +6,11 @@ import { products, type Product } from "@/lib/products"
 import { Button, buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
-const SHOWCASE_IDS = ["zakura", "zerocat", "classworks", "openin", "kernyr"] as const
-
 /** 确认横向拖拽的阈值；未超过则视为点击 */
 const DRAG_SLOP_PX = 14
 
 export function Products() {
-  const items = products.filter((p) =>
-    (SHOWCASE_IDS as readonly string[]).includes(p.id)
-  )
+  const items = products
   const [activeId, setActiveId] = useState(items[0]?.id ?? "")
   const [canPrev, setCanPrev] = useState(false)
   const [canNext, setCanNext] = useState(false)

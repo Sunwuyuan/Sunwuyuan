@@ -1,22 +1,22 @@
 export type Product = {
-  id: string
-  title: string
-  description: string
+  id: string;
+  title: string;
+  description: string;
   /** 展开态更长说明 */
-  detail: string
-  href: string
+  detail: string;
+  href: string;
   /** 可选背景图；未提供时展开态使用灰色底 */
-  image?: string
+  image?: string;
   /**
    * 有背景图时的文字色。默认 light（白字，适合深色图）。
    * 浅色图请设为 dark（深字 + 浅色遮罩）。
    */
-  imageText?: "light" | "dark"
+  imageText?: "light" | "dark";
   /** 展开态右上角淡色光晕，任意 CSS 颜色，如 #7c6cff */
-  tint?: string
-  badge?: string
-  cta?: string
-}
+  tint?: string;
+  badge?: string;
+  cta?: string;
+};
 
 export const products: Product[] = [
   {
@@ -31,6 +31,17 @@ export const products: Product[] = [
     image: "/media/products/zakura-1.png",
   },
   {
+    id: "bsbn",
+    title: "BilibiliSponsorBlockNext",
+    description: "捍卫生命时间的权利。",
+    detail: "去中心化的哔哩哔哩广告跳过服务。",
+    href: "https://bsb.wuyuan.dev",
+    tint: "#00a1d6",
+    badge: "服务",
+    cta: "访问 bsb.wuyuan.dev",
+    image: "/media/products/image.png",
+  },
+  {
     id: "zerocat",
     title: "零猫社区",
     description: "Scratch 作品发布 / 编程社区",
@@ -42,11 +53,21 @@ export const products: Product[] = [
     cta: "访问 zerocat.dev",
   },
   {
+    id: "domain",
+    title: "子域名部署",
+    description: "申请子域名、配置 DNS，由 Cloudflare 驱动",
+    detail: "申请子域名、配置 DNS，让项目几秒内上线。由 Cloudflare 驱动。",
+    href: "https://domain.houlang.cloud",
+    image: "/media/hlym.png",
+    tint: "#5b9fd4",
+    badge: "基础设施",
+    cta: "开始使用",
+  },
+  {
     id: "classworks",
     title: "Classworks 作业板",
     description: "适用于班级大屏的作业板",
-    detail:
-      "为大屏场景设计的作业展示板，清晰可读，方便课堂与班级日常使用。",
+    detail: "为大屏场景设计的作业展示板，清晰可读，方便课堂与班级日常使用。",
     href: "https://cs.houlang.cloud",
     tint: "#6a9fd8",
     badge: "教育",
@@ -63,28 +84,7 @@ export const products: Product[] = [
     badge: "扩展",
     cta: "获取扩展",
   },
-  {
-    id: "kernyr",
-    title: "Kernyr",
-    description: "论坛",
-    detail: "轻量论坛，用来讨论、沉淀与协作。",
-    href: "https://kernyr.wuyuan.dev",
-    tint: "#c47a6a",
-    badge: "论坛",
-    cta: "进入论坛",
-  },
-  {
-    id: "domain",
-    title: "子域名部署",
-    description: "申请子域名、配置 DNS，由 Cloudflare 驱动",
-    detail:
-      "申请子域名、配置 DNS，让项目几秒内上线。由 Cloudflare 驱动。",
-    href: "https://domain.houlang.cloud",
-    image: "/media/hlym.png",
-    tint: "#5b9fd4",
-    badge: "基础设施",
-    cta: "开始使用",
-  },
+
   {
     id: "zerocat-blog",
     title: "ZeroCat Blog",
@@ -95,4 +95,4 @@ export const products: Product[] = [
     badge: "博客",
     cta: "阅读博客",
   },
-]
+];
